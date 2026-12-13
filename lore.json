@@ -12,9 +12,11 @@
     },
     {
       "id": "registro-001",
-      "title": "???",
+      "title": "O CONSELHO",
       "subtitle": "Registro 001",
-      "locked": true
+      "unlockAt": "2026-12-13T13:02:00-03:00"
+      "text": "Em muito tempo eu queria ter um local só meu sabe? um lugar onde eu possa ser aceita, eu quero criar o meu proprio mundo,vaguei por muito tempo sem saber o sentido da vida, porém um rapaz chegou na minha vida e me ensinou a viver, foi como se um fogo tivesse acendido no meu coração. eu decidi criar o conselho pra concluir meu objetivo, me vingar pelo que fizeram com a minha irmã, que foi assasinada por uma caçadora de vampiros, eu vou achar essa caçadora e retalhar ela com prazer, eu vou fazer ela sangrar."
+      "ending": "SEJAM BEM VINDOS AO MEU CONSELHO"  
     },
     {
       "id": "registro-002",
